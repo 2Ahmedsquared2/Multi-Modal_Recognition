@@ -58,3 +58,13 @@ test/documents/
 test/video/
 test/MEDICAL_README.md
 test/README.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+credentials.*
+*credentials*.json
